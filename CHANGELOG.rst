@@ -9,6 +9,8 @@ CHANGELOG
 * Coverage tests for ``96592`` vs ``89720`` Nexus ability mappings
 * feat(events): expose AllianceEvent for shared control tracking
 * fix(security): replace xml.etree.ElementTree with defusedxml
+* Require Python 3.11+ (drop 3.9 and 3.10); lockfile resolves Pillow 13.0.0 only
+* Require Pillow>=13.0.0
 
 1.9.0 - June 24, 2026
 ---------------------
