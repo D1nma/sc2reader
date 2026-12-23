@@ -43,7 +43,7 @@ dynamic = [
 ]
 dependencies = [
   "mpyq",
-  "pillow",
+  "pillow>=13.0.0",
   "defusedxml",
 ]
 optional-dependencies.testing = [

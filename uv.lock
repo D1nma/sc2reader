@@ -186,7 +186,7 @@ testing = [
 requires-dist = [
     { name = "defusedxml" },
     { name = "mpyq" },
-    { name = "pillow" },
+    { name = "pillow", specifier = ">=13.0.0" },
     { name = "pytest", marker = "extra == 'testing'" },
 ]
 provides-extras = ["testing"]
