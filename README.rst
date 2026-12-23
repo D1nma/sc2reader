@@ -194,7 +194,7 @@ The new GameHeartNormalizerplugin is registered by default.
 Installation
 ================
 
-sc2reader runs on any system with Python 3.7+, or PyPy3 installed.
+sc2reader runs on any system with Python 3.11+, or PyPy3 installed.
 
 
 From PyPI (stable)
